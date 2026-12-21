@@ -87,6 +87,7 @@ const tools = {
   startPack: (n) => tool('pack_worker_node.mjs', n, (pool) => (bytes, codec) =>
     pool.run({ bytes, codec, level: CODECS[codec].level, block: CODECS[codec].block }, [bytes.buffer]).then((r) => r.bytes)),
   loadWmv3: async () => (await imp('wmv3.mjs'))(quiet()),
+  loadBink: async () => (await imp('bink.mjs'))(quiet()),  // pgr3-nx-installer: unused here (Node has no H.265 encoder)
   loadXma: async () => (await imp('xma.mjs'))(quiet()),
   loadZstd: async () => (await imp('zstd.mjs'))(quiet()),  // ssasr-nx-installer: the shaders' package (lib/zstd.js)
   ...(flag('opus') ? { encodeOpus: encodeOpusFfmpeg } : {}),
