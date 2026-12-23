@@ -2014,26 +2014,26 @@
           "vs_95e97f4991d2c6f6"
         ]
       },
-      "variants_sha256": "51ae0a6e8b1082d7e65c115c17458f5373e1ea25557d7eb29376f096f4598832",
+      "variants_sha256": "75cc651e72d0c335a2fd138caa780f3e24d69b002579c16337eae977afcb9e6c",
       "coverage": [
         {
           "name": "95",
           "file": "variants.txt",
           "min_score": 0.1818,
-          "sha256": "51ae0a6e8b1082d7e65c115c17458f5373e1ea25557d7eb29376f096f4598832",
-          "variants": 1879,
-          "total": 1879,
-          "card_bytes": 25638955
+          "sha256": "75cc651e72d0c335a2fd138caa780f3e24d69b002579c16337eae977afcb9e6c",
+          "variants": 2998,
+          "total": 2998,
+          "card_bytes": 40907710
         },
         {
           "name": "99",
           "file": "variants_99.txt",
           "min_score": 0.1071,
-          "sha256": "1daa1ec2458b8cc62e6d725fc2019ce58a0ff907365e0f7b51534b3d82b43cc2",
+          "sha256": "9607da4450736fc54ade1bc39e9870f064dc6a02f5f9fade3d9faf3ab05082a2",
           "variants": 105,
-          "total": 1984,
-          "card_bytes": 27071680,
-          "deko3d_shaders_sha256": "439c82587fabf5a1c71ca84bc1a9b8f1f9ae69e1c4196a8761c6101762a19a56"
+          "total": 3103,
+          "card_bytes": 42340435,
+          "deko3d_shaders_sha256": "2e3efbe75a1303c49c3723057a7decf0902fca80a77c251b006006bed9ebce22"
         }
       ],
       "files": [
@@ -2045,7 +2045,7 @@
         }
       ],
       "deko3d_glsl_sha256": "1c3c5557f27f7987ed24f185f3c7ebc9c1d4083626b73497f014bcb5e8a3e672",
-      "deko3d_shaders_sha256": "5c631456fc0227bf8df2e727d569922eec5405cfeef6ea04836c01ff79c262fd"
+      "deko3d_shaders_sha256": "63dd54328e32462995ef399cd277e203a3489155bcfe75bddb3da70a60a27c1d"
     }
   ],
   "shader_common_sha256": "90bc9dbd599af78835e4d493e3810c94e4fba9e77bad76a71371ac065b9ddbe7"

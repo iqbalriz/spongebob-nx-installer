@@ -16,7 +16,9 @@ nothing uploaded, the page writes `switch/spongebob-nx/` with:
   `lib/xex.js`; the port's `tools/spongebob_shader_records.py` writes the record), and 3 that the game makes at run time
   for its movies, built into the release NRO (`release/spongebob-nx.nro`, `BANJO_RENUT_RELEASE_SHADERS`).
 - **The shader variants compiled for the Switch** from the pipeline list in `release/` (the console prebuilds those
-  pipelines).
+  pipelines): 2,998 at **95 %**, 3,103 at **99 %**, about 25 MB on the SD card. With the raw vertex inputs' constants
+  (`make_release.py --variant-arg=--raw-inputs=<pipeline list>`) and each pipeline's generic variants (`--generic`):
+  without them every drawn vertex shader compiles on the console.
 - **The game's files** as they are or LZ4-packed (the `.360` data packages: about 418 MB to 180 MB), the code modules
   and `default.xex` as they are, and the folder index (no scan at the first start).
 - **The movies as H.265** (an option, on by default): the 10 Bink movies (616 MB) with their pictures re-encoded,
