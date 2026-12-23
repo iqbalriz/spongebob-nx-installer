@@ -35,6 +35,10 @@ What this fork changed from the template (3e3bafc): `game.json`; the Bink movies
 `wasm/uam` rebuilt from it with `lib/variants.js`'s cache tag `uam110-sw8-bnx7` (`test/uam_native_node.mjs`: the page's
 uam gives the port's uam DKSH byte for byte on all 343 shaders).
 
+**1.0.1** (2026-12-23, by Iqbalriz): the same NRO as 1.0.0; the page now compiles the vertex shader variants the game
+really asks for (the raw vertex inputs' constants). In an emulator run into the hub 1.0.0's package compiled 70 shaders
+while playing, this one none.
+
 Making a release, testing locally and how the page works: see
 [renut_nx_ultimate_installer](https://github.com/ChanseyIsTheBest/renut_nx_ultimate_installer)'s README.
 
